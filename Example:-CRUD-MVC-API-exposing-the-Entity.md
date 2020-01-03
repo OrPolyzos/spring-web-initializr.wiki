@@ -1,6 +1,6 @@
 # Usage Scenario
 Expose a MVC API with all the CRUD operations for a **User** Entity. For this specific example Freemarker was used as a Template Engine, but the library has no compatibility limitations as to the Template Engine to be used.    
-_In all the following code blocks, all the imports, constructors, getters and setters are omitted fore brevity_
+_In all the following code blocks, all the imports, constructors, getters and setters are omitted for brevity_
 
 # Implementations
 ### User 
