@@ -28,7 +28,7 @@ public class User implements ResourcePersistable<Long> {
   }
 }
 ```
-### User 
+### UserDto
 ```java
 public class UserDto {
 
