@@ -170,19 +170,19 @@ public class UserViewController implements RpViewController<User, Long> {
               <tbody>
               <#list userList as resource>
                 <tr>
-                  <td>${resource.rpId!""}</td>
+                  <td>${resource.id!""}</td>
                   <td>${resource.firstName!""}</td>
                   <td>${resource.lastName!""}</td>
                   <td>${resource.email!""}</td>
                   <td>
-                    <form action="/view/user/${resource.rpId}/edit" method="GET">
+                    <form action="/view/user/${resource.id}/edit" method="GET">
                       <button type="submit" class="btn btn-success">
                         <span class="glyphicon glyphicon-cog"></span>
                       </button>
                     </form>
                   </td>
                   <td>
-                    <form action="/view/user/${resource.rpId}/delete" method="POST">
+                    <form action="/view/user/${resource.id}/delete" method="POST">
                       <button type="submit" class="btn btn-danger" onclick="return confirm('Are you sure?')">
                         <span class="glyphicon glyphicon-remove"></span>
                       </button>
@@ -238,11 +238,11 @@ public class UserViewController implements RpViewController<User, Long> {
   <div class="panel panel-default">
     <div class="panel-heading"><a href="#edit-resource-panel" data-toggle="collapse">Edit</a></div>
     <div id="edit-resource-panel" class="panel-body collapse in">
-      <form action="/view/user/${user.rpId}/edit" method="POST" id="user" name="user">
+      <form action="/view/user/${user.id}/edit" method="POST" id="user" name="user">
         <div class="form-group">
           <label for="id">ID</label>
-            <@spring.bind "user.rpId"/>
-          <input type="text" class="form-control" id="id" name="id" value="${user.rpId!""}" readonly/>
+            <@spring.bind "user.id"/>
+          <input type="text" class="form-control" id="id" name="id" value="${user.id!""}" readonly/>
             <#list spring.status.errorMessages as error>
               <span class="errorMessage">${error}</span>
             </#list>
