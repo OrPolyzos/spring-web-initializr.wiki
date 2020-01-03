@@ -1,6 +1,6 @@
 # Usage Scenario
 Expose a REST API with all the CRUD operations for a **User** Entity.  
-_In all the following code blocks, all the imports, constructors, getters and setters are omitted fore brevity_
+_In all the following code blocks, all the imports, constructors, getters and setters are omitted for brevity_
 
 # Implementations
 ### User 
@@ -51,7 +51,7 @@ public class UserService implements NoDtoRpService<User, Long> {
 ### UserRestController
 ```java
 @RequestMapping("/api/user")
-@Controller
+@RestController
 public class UserRestController implements RpRestController<User, Long> {
 
     private final UserService userService;
